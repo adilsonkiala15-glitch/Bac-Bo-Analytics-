@@ -1,0 +1,200 @@
+{
+  "users": [
+    {
+      "email": "EngMenga@gmail.com",
+      "password": "$2b$10$z6uzt240POw2ewjd2kXmy.65QXXTAHAYZbSdV4pEVutUaAR8v8Bxu",
+      "telefone": "+351999999991",
+      "estado": "Ativo",
+      "diasDeAcesso": 9999,
+      "dataCriacao": "2026-07-06T01:26:17.432Z",
+      "dataExpiracao": "2053-11-20T01:26:17.432Z",
+      "ultimoAcesso": "2026-07-06T01:31:03.349Z",
+      "role": "admin",
+      "nome": "Eng. Menga",
+      "currentSequence": "",
+      "modelWeights": {
+        "Frequência Geral": 1,
+        "Markov 1ª Ordem": 1.5,
+        "Markov 2ª Ordem": 2,
+        "Markov 3ª Ordem": 2.5,
+        "Markov Variável": 2,
+        "Teorema de Bayes": 2.5,
+        "Transições de Estado": 1.2,
+        "Tendência Exponencial": 1.8,
+        "Análise de Streaks": 2.2,
+        "Padrão Alternado": 2.5,
+        "Média Móvel de Sinal": 1
+      }
+    },
+    {
+      "email": "EngClaudio@gmail.com",
+      "password": "$2b$10$oafLgm/IhmEpnk/5kfLO6.elECOppeFC4GhoDNhyYlBFSAqfIQaHK",
+      "telefone": "+351999999992",
+      "estado": "Ativo",
+      "diasDeAcesso": 9999,
+      "dataCriacao": "2026-07-06T01:26:17.432Z",
+      "dataExpiracao": "2053-11-20T01:26:17.432Z",
+      "ultimoAcesso": "2026-07-06T01:27:43.104Z",
+      "role": "admin",
+      "nome": "Eng. Cláudio",
+      "currentSequence": "",
+      "modelWeights": {
+        "Frequência Geral": 1,
+        "Markov 1ª Ordem": 1.5,
+        "Markov 2ª Ordem": 2,
+        "Markov 3ª Ordem": 2.5,
+        "Markov Variável": 2,
+        "Teorema de Bayes": 2.5,
+        "Transições de Estado": 1.2,
+        "Tendência Exponencial": 1.8,
+        "Análise de Streaks": 2.2,
+        "Padrão Alternado": 2.5,
+        "Média Móvel de Sinal": 1
+      }
+    },
+    {
+      "email": "EngEduardo@gmail.com",
+      "password": "$2b$10$WCiDvCdS6vFxUP2oNe/Es.i2KGGN6Lyohn4T8WT7gqkHrHyWPt0t2",
+      "telefone": "+351999999993",
+      "estado": "Ativo",
+      "diasDeAcesso": 9999,
+      "dataCriacao": "2026-07-06T01:26:17.432Z",
+      "dataExpiracao": "2053-11-20T01:26:17.432Z",
+      "ultimoAcesso": null,
+      "role": "admin",
+      "nome": "Eng. Eduardo",
+      "currentSequence": "",
+      "modelWeights": {
+        "Frequência Geral": 1,
+        "Markov 1ª Ordem": 1.5,
+        "Markov 2ª Ordem": 2,
+        "Markov 3ª Ordem": 2.5,
+        "Markov Variável": 2,
+        "Teorema de Bayes": 2.5,
+        "Transições de Estado": 1.2,
+        "Tendência Exponencial": 1.8,
+        "Análise de Streaks": 2.2,
+        "Padrão Alternado": 2.5,
+        "Média Móvel de Sinal": 1
+      }
+    },
+    {
+      "email": "adilsonkiala15@gmail.com",
+      "password": "$2b$10$vBNyz0ImdtGGHfu.r2nJhe1rBGzJL8xsgs5NqAJCzhaE/srnSB4Vq",
+      "telefone": "244934740428",
+      "estado": "Ativo",
+      "diasDeAcesso": 1,
+      "dataCriacao": "2026-07-06T01:28:56.648Z",
+      "dataExpiracao": "2026-07-07T01:28:56.648Z",
+      "ultimoAcesso": "2026-07-06T01:32:23.092Z",
+      "role": "user",
+      "nome": "adilsonkiala15",
+      "currentSequence": "",
+      "modelWeights": {
+        "Frequência Geral": 1,
+        "Markov 1ª Ordem": 1.5,
+        "Markov 2ª Ordem": 2,
+        "Markov 3ª Ordem": 2.5,
+        "Markov Variável": 2,
+        "Teorema de Bayes": 2.5,
+        "Transições de Estado": 1.2,
+        "Tendência Exponencial": 1.8,
+        "Análise de Streaks": 2.2,
+        "Padrão Alternado": 2.5,
+        "Média Móvel de Sinal": 1
+      }
+    }
+  ],
+  "history": [
+    {
+      "id": "yw6imtt",
+      "userId": "adilsonkiala15@gmail.com",
+      "input": "P B T B P B T T B P T T B P",
+      "previsao": "BANKER",
+      "probabilidades": {
+        "PLAYER": 12.76,
+        "BANKER": 45.4,
+        "TIE": 41.22
+      },
+      "confianca": "ALTA",
+      "sinal": "OPERAR",
+      "recomendacao": "Entrar em BANKER.",
+      "dominante": "Markov 1ª Ordem",
+      "explicacao": "A decisão de operar no **Banker** apoia-se na elevada probabilidade de transição do modelo de Markov de 1ª ordem, que indica uma forte tendência de mudança após o último registo \"P\" (historicamente evoluindo para Banker nesta sequência). O Teorema de Bayes valida esta direção, ajustando a distribuição após a recente saturação de empates (*Tie*) e estabilizando a frequência geral a favor do Banker (45,4%). Embora a quebra de *streaks* e os padrões alternados sugiram uma correção matemática iminente contra a fraca probabilidade do Player (12,76%), recorde-se que esta é uma análise de tendências estatísticas de risco moderado, sujeita à volatilidade natural do jogo.",
+      "data": "2026-07-06",
+      "hora": "01:33:20",
+      "timestamp": "2026-07-06T01:33:20.539Z",
+      "resultadoReal": null,
+      "winLoss": null
+    },
+    {
+      "id": "swx6tem",
+      "userId": "adilsonkiala15@gmail.com",
+      "input": "P B T B P B T T B P T T B P",
+      "previsao": "BANKER",
+      "probabilidades": {
+        "PLAYER": 12.76,
+        "BANKER": 45.4,
+        "TIE": 41.22
+      },
+      "confianca": "ALTA",
+      "sinal": "OPERAR",
+      "recomendacao": "Entrar em BANKER.",
+      "dominante": "Markov 1ª Ordem",
+      "explicacao": "O motor híbrido de decisão identificou uma concordância estatística de 88.9% favorecendo a entrada em BANKER. O modelo de Markov 1ª Ordem confirmou a tendência devido à quebra de streak ou estabilidade de transições nas últimas 14 jogadas. A probabilidade ponderada de 45.4% suporta a nossa recomendação para BANKER com nível de confiança ALTA.",
+      "data": "2026-07-06",
+      "hora": "01:33:51",
+      "timestamp": "2026-07-06T01:33:51.450Z",
+      "resultadoReal": "BANKER",
+      "winLoss": "WIN"
+    },
+    {
+      "id": "z721gdx",
+      "userId": "adilsonkiala15@gmail.com",
+      "input": "P T B P",
+      "previsao": "NÃO APOSTAR",
+      "probabilidades": {
+        "PLAYER": 24.36,
+        "BANKER": 29.29,
+        "TIE": 45.63
+      },
+      "confianca": "BAIXA",
+      "sinal": "SEM ENTRADA",
+      "recomendacao": "Aguardar próxima rodada.",
+      "dominante": "Padrão Alternado",
+      "explicacao": "Os modelos estatísticos de Markov de 2ª e 3ª ordem, combinados com o Teorema de Bayes, apresentam elevados graus de divergência nesta rodada. A concordância entre os algoritmos ficou em apenas 37.5%, indicando alta incerteza. Para mitigar o risco de LOSS, a inteligência híbrida recomenda aguardar que uma sequência estável ou padrão claro (como streaks prolongados ou alternâncias lineares) se estabeleça nas próximas rodadas.",
+      "data": "2026-07-06",
+      "hora": "01:34:40",
+      "timestamp": "2026-07-06T01:34:40.462Z",
+      "resultadoReal": null,
+      "winLoss": null
+    }
+  ],
+  "logs": [
+    {
+      "id": "nio9qkp",
+      "timestamp": "2026-07-06T01:28:56.648Z",
+      "action": "Criar Utilizador",
+      "adminEmail": "EngClaudio@gmail.com",
+      "details": "Criada conta para adilsonkiala15@gmail.com com 1 dias de licença."
+    },
+    {
+      "id": "fj8sbqa",
+      "timestamp": "2026-07-06T01:31:57.127Z",
+      "action": "Editar Utilizador",
+      "adminEmail": "EngMenga@gmail.com",
+      "details": "Editada conta de adilsonkiala15@gmail.com. Estado: Ativo. Dias: 1."
+    }
+  ],
+  "engineState": {
+    "status": "Online",
+    "consecutiveLosses": 0,
+    "pauseStartTime": null,
+    "pauseEndTime": null,
+    "disabled": false,
+    "lastPrediction": null,
+    "lastWin": null,
+    "lastLoss": null
+  },
+  "engineLogs": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "BAC BO BOT",
+  "description": "Sistema completo e profissional de análise estatística e predição híbrida para Bac Bo com gerência administrativa de licenças.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
